@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="github-banner.jpg" width="100%" alt="Ali Al-Kazaly | علي عاصف - PAIS" />
+  <img src="banner.jpg" width="100%" alt="Ali Al-Kazaly | علي عاصف - PAIS" />
 </p>
